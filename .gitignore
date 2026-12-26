@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.env.txt
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+artifacts/
+dubai_food_delivery_time.csv
+dubai_food_delivery_time_preprocessed.csv
